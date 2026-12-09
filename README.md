@@ -32,9 +32,8 @@ Atualmente, direciono meus conhecimentos para o desenvolvimento backend e para o
 
 ### 🔗 Onde me encontrar
 
-[![GitHub](https://img.shields.io/badge/GitHub-ErickSChaves-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ErickSChaves)
-
----
+- 📧 **Gmail:** [erickdasilvachaves2005@gmail.com](mailto:erickdasilvachaves2005@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/erick-chaves-4a1994291](https://www.linkedin.com/in/erick-chaves-4a1994291/)
 
 <div align="center">
   <i>Transformando conhecimento técnico em soluções e projetos. 🚀</i>
