@@ -43,8 +43,3 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-ErickSChaves-181717?style=for-the-badge&logo=github)](https://github.com/ErickSChaves)
 
----
-
-<div align="center">
-  <i>Estudando, desenvolvendo e evoluindo constantemente. 🚀</i>
-</div>
