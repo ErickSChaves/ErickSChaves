@@ -40,21 +40,6 @@
 
 </div>
 
----
-
-## 💼 Experiência profissional
-
-- Desenvolvimento e manutenção de aplicações Mainframe.
-- Programação COBOL Online (CICS) e Batch.
-- Modelagem, criação e manutenção de tabelas DB2.
-- Desenvolvimento de rotinas utilizando COBOL, CICS e DB2.
-- Utilização de JCL, Endevor, TSO/ISPF e ferramentas de desenvolvimento Mainframe.
-
----
-
-## 📌 Projetos
-
-Confira meus projetos e estudos no GitHub:
 
 [![GitHub](https://img.shields.io/badge/GitHub-ErickSChaves-181717?style=for-the-badge&logo=github)](https://github.com/ErickSChaves)
 
