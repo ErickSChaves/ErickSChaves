@@ -1,4 +1,4 @@
-# Olá! Sou Erick Chaves 👨‍💻
+# Olá! Sou Erick Chaves
 
 Desenvolvedor de software com experiência em desenvolvimento Mainframe. Tenho interesse em explorar diferentes tecnologias, desenvolver soluções eficientes e aprofundar meus conhecimentos em engenharia de software e arquiteturas.
 
