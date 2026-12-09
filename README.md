@@ -1,8 +1,6 @@
 # Olá! Sou Erick Chaves 👨‍💻
 
-**Desenvolvedor de Software | Backend Java & Ecossistema Mainframe**
-
-Profissional com experiência no desenvolvimento e manutenção de sistemas críticos de alta disponibilidade em ambientes **Mainframe** e construção de aplicações modernas. Atualmente, foco na evolução de arquiteturas escaláveis e desenvolvimento **Backend com Java e Spring Boot**, unindo a robustez do legado às práticas atuais de engenharia de software.
+Desenvolvedor de software com experiência em desenvolvimento Mainframe. Tenho interesse em explorar diferentes tecnologias, desenvolver soluções eficientes e aprofundar meus conhecimentos em engenharia de software e arquiteturas.
 
 ---
 
@@ -53,6 +51,3 @@ Profissional com experiência no desenvolvimento e manutenção de sistemas crí
 
 <br/>
 
-<div align="center">
-  <sub><i>Conectando a solidez de sistemas críticos à agilidade da arquitetura moderna. 🚀</i></sub>
-</div>
