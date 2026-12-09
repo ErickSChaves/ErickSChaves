@@ -1,45 +1,41 @@
-# Olá! Eu sou o Erick Chaves 👋
+# Olá! Sou Erick Chaves 👨‍💻
 
-💻 Desenvolvedor com experiência em **Mainframe (COBOL)** e interesse em desenvolvimento de software, arquitetura de soluções e novas tecnologias.
+Desenvolvedor de software com experiência em ambientes Mainframe e desenvolvimento de aplicações. Tenho interesse em tecnologia, engenharia de software e arquitetura de soluções.
 
-🎓 Formado em Análise e Desenvolvimento de Sistemas. Atualmente cursando pós-graduação em Arquitetura de Soluções na FIAP.
+Atualmente, direciono meus conhecimentos para o desenvolvimento backend e para o ecossistema Java.
 
----
+### Sobre mim
 
-## 📊 Estatísticas do GitHub
+- 🎓 Formação em Análise e Desenvolvimento de Sistemas.
+- 📚 Pós-graduação em Arquitetura de Soluções pela FIAP.
+- 💻 Experiência profissional com COBOL, CICS, DB2 e JCL.
+- 🚀 Desenvolvimento de projetos utilizando Java, Spring Boot e outras tecnologias.
+
+### 💻 Linguagens e frameworks
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/COBOL-00599C?style=for-the-badge&logo=ibm&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
+
+### 🗄️ Bancos de dados
+
+<img src="https://img.shields.io/badge/DB2-052FAD?style=for-the-badge&logo=ibm&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+
+### ⚙️ Ferramentas e ambiente de desenvolvimento
+
+<img src="https://img.shields.io/badge/IBM_Mainframe-052FAD?style=for-the-badge&logo=ibm&logoColor=white"/> <img src="https://img.shields.io/badge/CICS-00599C?style=for-the-badge&logo=ibm&logoColor=white"/> <img src="https://img.shields.io/badge/JCL-00599C?style=for-the-badge&logo=ibm&logoColor=white"/> <img src="https://img.shields.io/badge/Endevor-00599C?style=for-the-badge&logo=ibm&logoColor=white"/> <img src="https://img.shields.io/badge/TSO%2FISPF-052FAD?style=for-the-badge&logo=ibm&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+
+### 📈 GitHub
 
 <div align="center">
   <img height="165em" src="./profile/stats.svg"/>
   <img height="165em" src="./profile/top-langs.svg"/>
 </div>
 
+### 🔗 Onde me encontrar
+
+[![GitHub](https://img.shields.io/badge/GitHub-ErickSChaves-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ErickSChaves)
+
 ---
 
-## 🚀 Minhas principais tecnologias
-
 <div align="center">
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
-<img src="https://img.shields.io/badge/COBOL-00599C?style=for-the-badge&logo=ibm&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-
+  <i>Transformando conhecimento técnico em soluções e projetos. 🚀</i>
 </div>
-
-## 🛠️ Tecnologias secundárias
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-
-</div>
-
-
-[![GitHub](https://img.shields.io/badge/GitHub-ErickSChaves-181717?style=for-the-badge&logo=github)](https://github.com/ErickSChaves)
-
