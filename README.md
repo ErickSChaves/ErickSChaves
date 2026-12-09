@@ -9,8 +9,6 @@ Desenvolvedor de software com experiência em desenvolvimento Mainframe. Tenho i
 - 🎓 **Formação:** Tecnólogo em Análise e Desenvolvimento de Sistemas.
 - 📚 **Especialização:** Pós-graduando em **Arquitetura de Soluções** pela FIAP.
 - 🏦 **Experiência Core:** Atuação profissional em ambientes corporativos com **COBOL, CICS, DB2 e JCL**.
-- 🚀 **Foco Atual:** Desenvolvimento de APIs, microsserviços e soluções backend utilizando **Java e Spring Boot**.
-
 ---
 
 ### 🛠️ Stack Tecnológica
